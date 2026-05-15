@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sivamani Portfolio</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:#020617;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    .gradient{
+      background:linear-gradient(90deg,#06b6d4,#3b82f6);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+
+    .glow{
+      box-shadow:0 0 25px #06b6d4;
+    }
+
+    .card{
+      background:#0f172a;
+      border:1px solid #1e293b;
+      transition:0.4s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      border-color:#06b6d4;
+      box-shadow:0 0 20px #06b6d4;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="fixed w-full bg-slate-950/80 backdrop-blur-md z-50">
+
+    <div class="max-w-7xl mx-auto flex justify-between items-center p-5">
+
+      <h1 class="text-3xl font-bold gradient">
+        Sivamani
+      </h1>
+
+      <ul class="flex gap-8 text-lg">
+        <li><a href="#home" class="hover:text-cyan-400">Home</a></li>
+        <li><a href="#about" class="hover:text-cyan-400">About</a></li>
+        <li><a href="#skills" class="hover:text-cyan-400">Skills</a></li>
+        <li><a href="#education" class="hover:text-cyan-400">Education</a></li>
+        <li><a href="#projects" class="hover:text-cyan-400">Projects</a></li>
+        <li><a href="#contact" class="hover:text-cyan-400">Contact</a></li>
+      </ul>
+
+    </div>
+
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home"
+  class="min-h-screen flex flex-col justify-center items-center text-center px-6">
+
+    <img src="file:///C:\Users\k sivamani\Downloads\WhatsApp Image 2026-05-14 at 4.41.46 PM.jpeg"
+    class="w-40 h-40 object-cover rounded-full border-4 border-cyan-400">
+    <h2 class="text-6xl font-bold mb-4">
+      Hi, I'm <span class="gradient">Sivamani</span>
+    </h2>
+
+    <p class="max-w-2xl text-slate-300 text-xl leading-9">
+      Frontend & Python Developer passionate about building
+      modern websites and creative web applications.
+    </p>
+
+    <div class="flex gap-6 mt-10">
+
+      <button
+      class="bg-cyan-400 text-black px-8 py-4 rounded-xl font-bold hover:scale-110 transition">
+      Hire Me
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-24 px-6">
+
+    <h2 class="text-5xl font-bold text-center mb-16">
+      About <span class="gradient">Me</span>
+    </h2>
+
+    <div class="max-w-4xl mx-auto text-center text-slate-300 text-xl leading-10">
+
+      <p>
+        I am Sivamani, a passionate web developer and Python programmer.
+        I love creating responsive websites, interactive UI designs,
+        and modern web applications using HTML, CSS, JavaScript, and Python.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-24 px-6 bg-slate-950">
+
+    <h2 class="text-5xl font-bold text-center mb-16">
+      My <span class="gradient">Skills</span>
+    </h2>
+
+    <div class="grid md:grid-cols-4 gap-8 max-w-6xl mx-auto">
+
+      <div class="card p-10 rounded-2xl text-center">
+        <i class="fa-brands fa-html5 text-6xl text-orange-500 mb-5"></i>
+        <h3 class="text-2xl font-bold">HTML</h3>
+      </div>
+
+      <div class="card p-10 rounded-2xl text-center">
+        <i class="fa-brands fa-css3-alt text-6xl text-blue-500 mb-5"></i>
+        <h3 class="text-2xl font-bold">CSS</h3>
+      </div>
+
+      <div class="card p-10 rounded-2xl text-center">
+        <i class="fa-brands fa-js text-6xl text-yellow-400 mb-5"></i>
+        <h3 class="text-2xl font-bold">JavaScript</h3>
+      </div>
+
+      <div class="card p-10 rounded-2xl text-center">
+        <i class="fa-brands fa-python text-6xl text-cyan-400 mb-5"></i>
+        <h3 class="text-2xl font-bold">Python</h3>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="py-24 px-6">
+
+    <h2 class="text-5xl font-bold text-center mb-16">
+      My <span class="gradient">Education</span>
+    </h2>
+
+    <div class="max-w-4xl mx-auto">
+
+      <div class="card p-10 rounded-2xl">
+
+        <h3 class="text-3xl font-bold mb-4 text-cyan-400">
+          B.Sc Computer Science
+        </h3>
+
+        <p class="text-xl text-slate-300">
+          GTN Arts College
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-24 px-6 bg-slate-950">
+
+    <h2 class="text-5xl font-bold text-center mb-16">
+      My <span class="gradient">Projects</span>
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-10 max-w-7xl mx-auto">
+
+      <div class="card rounded-2xl overflow-hidden">
+
+        <img src="https://picsum.photos/500/300?1">
+
+        <div class="p-6">
+
+          <h3 class="text-2xl font-bold mb-3">
+            Portfolio Website
+          </h3>
+
+          <p class="text-slate-400">
+            Responsive portfolio website using HTML CSS and JavaScript.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="card rounded-2xl overflow-hidden">
+
+        <img src="https://picsum.photos/500/300?2">
+
+        <div class="p-6">
+
+          <h3 class="text-2xl font-bold mb-3">
+            Python Application
+          </h3>
+
+          <p class="text-slate-400">
+            Automation and desktop applications using Python.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="card rounded-2xl overflow-hidden">
+
+        <img src="https://picsum.photos/500/300?3">
+
+        <div class="p-6">
+
+          <h3 class="text-2xl font-bold mb-3">
+            JavaScript UI
+          </h3>
+
+          <p class="text-slate-400">
+            Interactive frontend UI with animations and effects.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-24 px-6">
+
+    <h2 class="text-5xl font-bold text-center mb-16">
+      Contact <span class="gradient">Me</span>
+    </h2>
+
+    <div class="max-w-4xl mx-auto">
+
+      <div class="card p-10 rounded-2xl text-center">
+
+        <h3 class="text-3xl font-bold mb-8 text-cyan-400">
+          Get In Touch
+        </h3>
+
+        <div class="space-y-6 text-lg">
+
+          <p>
+            <i class="fa-solid fa-envelope text-cyan-400"></i>
+            sksivamani5214@gmail.com
+          </p>
+
+          <p>
+            <i class="fa-solid fa-phone text-cyan-400"></i>
+            7449265214
+          </p>
+
+          <p>
+            <i class="fa-solid fa-location-dot text-cyan-400"></i>
+            Tamil Nadu, India
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 text-center border-t border-slate-800">
+
+    <p class="text-slate-400">
+      © 2026 Sivamani | All Rights Reserved
+    </p>
+
+  </footer>
+
+</body>
+</html>
